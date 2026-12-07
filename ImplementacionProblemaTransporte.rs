@@ -1,6 +1,7 @@
 use std::io::{self, Write};
 use good_lp::{variables, variable, default_solver, SolverModel, constraint, Solution};
 
+
 // Función auxiliar para leer números decimales (f64) desde la consola sin errores
 fn leer_numero(mensaje: &str) -> f64 {
     loop {
